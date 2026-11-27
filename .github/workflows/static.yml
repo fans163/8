@@ -67,8 +67,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          # Upload entire repository
-          # path: ${{ env.UPLOAD_PATH }}
+          path: .            # 上传整个仓库作为站点内容
           retention-days: 1
 
       - name: Deploy to GitHub Pages
