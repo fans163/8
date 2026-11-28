@@ -1,3 +1,10 @@
+###### 🏁 仓库来源说明
+
+> **本仓库系 Fork 自上游项目** [**cluntop/tvbox**](https://github.com/cluntop/tvbox)（<https://github.com/cluntop/tvbox>）。
+> 原项目由 clun 维护，本 Fork 由 fans163 用于自定义配置与自动更新。代码已脱离上游历史，更新与运行均独立完成，仅保留 GitHub 层面的 Fork 标记。原项目版权及免责声明见上游仓库与本项目 DISCLAIMER。
+
+---
+
 ###### ⚠️ **重要提示**：使用前请务必阅读 [免责声明](DISCLAIMER.md)
 
 #### 欢迎 Star 及 PR 共同改进
