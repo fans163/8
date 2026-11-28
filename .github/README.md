@@ -1,3 +1,10 @@
+###### ⛔ 使用限制声明
+
+> **本仓库为私有自用，禁止传播引用。**
+> 未经仓库所有者明确授权，任何人不得转载、分发、引用或公开使用本仓库的内容与接口。
+
+---
+
 ###### 🏁 仓库来源说明
 
 > **本仓库系 Fork 自上游项目** [**cluntop/tvbox**](https://github.com/cluntop/tvbox)（<https://github.com/cluntop/tvbox>）。
