@@ -6,97 +6,89 @@ CCTV-8K 超高清,https://iptv.yang-1989.xyz/cn/tj5uqv.m3u8$LR•IPV4•2『线�
 央视频道,#genre#
 CCTV-4K,http://198.204.240.250:82/live/cctv4k.m3u8$LR•IPV4•2『线路1』
 CCTV-4K,https://iptv.yang-1989.xyz/cn/42etb3.m3u8$LR•IPV4•2『线路2』
-CCTV,http://183.196.25.171:808/hls/77/index.m3u8$LR•IPV4•91『线路1』
-CCTV,http://183.196.25.171:808/hls/11/index.m3u8$LR•IPV4•91『线路2』
-CCTV,http://183.196.25.171:808/hls/93/index.m3u8$LR•IPV4•91『线路3』
-CCTV,http://120.40.39.246:352/newlive/live/hls/3/live.m3u8$LR•IPV4•91『线路4』
-CCTV,http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009$LR•IPV4•91『线路5』
-CCTV,http://120.238.94.82:9901/tsfile/live/1030_1.m3u8$LR•IPV4•91『线路6』
-CCTV,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009$LR•IPV4•91『线路7』
-CCTV,http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009$LR•IPV4•91『线路8』
-CCTV,http://198.204.228.26/live/cctv14hd.m3u8$LR•IPV4•91『线路9』
-CCTV,http://173.208.212.130:8181/1080p/cctv14.m3u8$LR•IPV4•91『线路10』
-CCTV,http://204.12.221.218:8181/3m1080p/cctv14.m3u8$LR•IPV4•91『线路11』
-CCTV,http://118.122.144.115:8888/newlive/live/hls/16/live.m3u8$LR•IPV4•91『线路12』
-CCTV,http://69.30.245.50/live/cctv6.m3u8$LR•IPV4•91『线路13』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub$LR•IPV4•91『线路14』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub$LR•IPV4•91『线路15』
-CCTV,http://74.91.26.218:82/live/cctv1hd.m3u8$LR•IPV4•91『线路16』
-CCTV,http://69.30.245.50/live/cctv1.m3u8$LR•IPV4•91『线路17』
-CCTV,http://74.91.26.218:82/live/cctv4hd.m3u8$LR•IPV4•91『线路18』
-CCTV,http://74.91.26.218:82/live/cctv11hd.m3u8$LR•IPV4•91『线路19』
-CCTV,http://74.91.26.218:82/live/cctv15hd.m3u8$LR•IPV4•91『线路20』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub$LR•IPV4•91『线路21』
-CCTV,http://74.91.26.218:82/live/cctv13hd.m3u8$LR•IPV4•91『线路22』
-CCTV,http://74.91.26.218:82/live/cctv3hd.m3u8$LR•IPV4•91『线路23』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub$LR•IPV4•91『线路24』
-CCTV,http://74.91.26.218:82/live/cctv14hd.m3u8$LR•IPV4•91『线路25』
-CCTV,http://74.91.26.218:82/live/cctv2hd.m3u8$LR•IPV4•91『线路26』
-CCTV,http://74.91.26.218:82/live/cctv16hd.m3u8$LR•IPV4•91『线路27』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub$LR•IPV4•91『线路28』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub$LR•IPV4•91『线路29』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub$LR•IPV4•91『线路30』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub$LR•IPV4•91『线路31』
-CCTV,http://74.91.26.218:82/live/cctv12hd.m3u8$LR•IPV4•91『线路32』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub$LR•IPV4•91『线路33』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub$LR•IPV4•91『线路34』
-CCTV,http://74.91.26.218:82/live/cctv8hd.m3u8$LR•IPV4•91『线路35』
-CCTV,http://74.91.26.218:82/live/cctv7hd.m3u8$LR•IPV4•91『线路36』
-CCTV,http://74.91.26.218:82/live/cctv10hd.m3u8$LR•IPV4•91『线路37』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub$LR•IPV4•91『线路38』
-CCTV,http://74.91.26.218:82/live/cctv17hd.m3u8$LR•IPV4•91『线路39』
-CCTV,http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub$LR•IPV4•91『线路40』
-CCTV,https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8$LR•IPV4•91『线路41』
-CCTV,https://event.pull.hebtv.com/jishi/cp1.m3u8$LR•IPV4•91『线路42』
-CCTV,https://event.pull.hebtv.com/jishi/cp2.m3u8$LR•IPV4•91『线路43』
-CCTV,https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4•91『线路44』
-CCTV,https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4•91『线路45』
-CCTV,https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4•91『线路46』
-CCTV,https://live.eac-news.com/CCTV/streams/cctv6.m3u8$LR•IPV4•91『线路47』
-CCTV,https://cdnbarinas.tvzamora.com/cctv/index.m3u8$LR•IPV4•91『线路48』
-CCTV,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8$LR•IPV4•91『线路49』
-CCTV,http://go.bkpcp.top/mg/cctv13$LR•IPV4•91『线路50』
-CCTV,https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8$LR•IPV4•91『线路51』
-CCTV,https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/charlotte/G0055_009/playlist.m3u8$LR•IPV4•91『线路52』
-CCTV,https://solo.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8$LR•IPV4•91『线路53』
-CCTV,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p$LR•IPV4•91『线路54』
-CCTV,https://xykt-fix.github.io/Y77.m3u8$LR•IPV4•91『线路55』
-CCTV,https://iptv.yang-1989.xyz/cn/aqrp95.m3u8$LR•IPV4•91『线路56』
-CCTV,https://iptv.yang-1989.xyz/cn/rnvcud.m3u8$LR•IPV4•91『线路57』
-CCTV,https://iptv.yang-1989.xyz/cn/9daf7w.m3u8$LR•IPV4•91『线路58』
-CCTV,https://iptv.yang-1989.xyz/cn/ysnymb.m3u8$LR•IPV4•91『线路59』
-CCTV,https://iptv.yang-1989.xyz/cn/rd8hm7.m3u8$LR•IPV4•91『线路60』
-CCTV,https://iptv.yang-1989.xyz/cn/e3m3nn.m3u8$LR•IPV4•91『线路61』
-CCTV,https://iptv.yang-1989.xyz/cn/xhmp8z.m3u8$LR•IPV4•91『线路62』
-CCTV,https://iptv.yang-1989.xyz/cn/zw8fwj.m3u8$LR•IPV4•91『线路63』
-CCTV,https://iptv.yang-1989.xyz/cn/j3casj.m3u8$LR•IPV4•91『线路64』
-CCTV,https://iptv.yang-1989.xyz/cn/9wajnc.m3u8$LR•IPV4•91『线路65』
-CCTV,https://iptv.yang-1989.xyz/cn/9x53v4.m3u8$LR•IPV4•91『线路66』
-CCTV,https://iptv.yang-1989.xyz/cn/q7s3jj.m3u8$LR•IPV4•91『线路67』
-CCTV,https://iptv.yang-1989.xyz/cn/envehr.m3u8$LR•IPV4•91『线路68』
-CCTV,https://iptv.yang-1989.xyz/cn/zpynk2.m3u8$LR•IPV4•91『线路69』
-CCTV,https://iptv.yang-1989.xyz/cn/83v9e4.m3u8$LR•IPV4•91『线路70』
-CCTV,https://iptv.yang-1989.xyz/cn/zqpc9b.m3u8$LR•IPV4•91『线路71』
-CCTV,https://iptv.yang-1989.xyz/cn/dyvjc5.m3u8$LR•IPV4•91『线路72』
-CCTV,https://iptv.yang-1989.xyz/cn/5as3vt.m3u8$LR•IPV4•91『线路73』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226895/1.m3u8?$LR•IPV6•91『线路74』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226893/1.m3u8?$LR•IPV6•91『线路75』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226471/1.m3u8?$LR•IPV6•91『线路76』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226335/1.m3u8?$LR•IPV6•91『线路77』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226469/1.m3u8?$LR•IPV6•91『线路78』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226894/1.m3u8?$LR•IPV6•91『线路79』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226468/1.m3u8?$LR•IPV6•91『线路80』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226946/1.m3u8?$LR•IPV6•91『线路81』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226485/1.m3u8?$LR•IPV6•91『线路82』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226944/1.m3u8?$LR•IPV6•91『线路83』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226937/1.m3u8?$LR•IPV6•91『线路84』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226334/1.m3u8?$LR•IPV6•91『线路85』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226942/1.m3u8?$LR•IPV6•91『线路86』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226316/1.m3u8?$LR•IPV6•91『线路87』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226947/1.m3u8?$LR•IPV6•91『线路88』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226333/1.m3u8?$LR•IPV6•91『线路89』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227002/1.m3u8?$LR•IPV6•91『线路90』
-CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226318/1.m3u8?$LR•IPV6•91『线路91』
+CCTV,http://183.196.25.171:808/hls/77/index.m3u8$LR•IPV4•83『线路1』
+CCTV,http://183.196.25.171:808/hls/11/index.m3u8$LR•IPV4•83『线路2』
+CCTV,http://183.196.25.171:808/hls/93/index.m3u8$LR•IPV4•83『线路3』
+CCTV,http://69.30.245.50/live/cctv6.m3u8$LR•IPV4•83『线路4』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub$LR•IPV4•83『线路5』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub$LR•IPV4•83『线路6』
+CCTV,http://74.91.26.218:82/live/cctv1hd.m3u8$LR•IPV4•83『线路7』
+CCTV,http://69.30.245.50/live/cctv1.m3u8$LR•IPV4•83『线路8』
+CCTV,http://74.91.26.218:82/live/cctv4hd.m3u8$LR•IPV4•83『线路9』
+CCTV,http://74.91.26.218:82/live/cctv11hd.m3u8$LR•IPV4•83『线路10』
+CCTV,http://74.91.26.218:82/live/cctv15hd.m3u8$LR•IPV4•83『线路11』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub$LR•IPV4•83『线路12』
+CCTV,http://74.91.26.218:82/live/cctv13hd.m3u8$LR•IPV4•83『线路13』
+CCTV,http://74.91.26.218:82/live/cctv3hd.m3u8$LR•IPV4•83『线路14』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub$LR•IPV4•83『线路15』
+CCTV,http://74.91.26.218:82/live/cctv14hd.m3u8$LR•IPV4•83『线路16』
+CCTV,http://74.91.26.218:82/live/cctv2hd.m3u8$LR•IPV4•83『线路17』
+CCTV,http://74.91.26.218:82/live/cctv16hd.m3u8$LR•IPV4•83『线路18』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub$LR•IPV4•83『线路19』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub$LR•IPV4•83『线路20』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub$LR•IPV4•83『线路21』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub$LR•IPV4•83『线路22』
+CCTV,http://74.91.26.218:82/live/cctv12hd.m3u8$LR•IPV4•83『线路23』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub$LR•IPV4•83『线路24』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub$LR•IPV4•83『线路25』
+CCTV,http://74.91.26.218:82/live/cctv8hd.m3u8$LR•IPV4•83『线路26』
+CCTV,http://74.91.26.218:82/live/cctv7hd.m3u8$LR•IPV4•83『线路27』
+CCTV,http://74.91.26.218:82/live/cctv10hd.m3u8$LR•IPV4•83『线路28』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub$LR•IPV4•83『线路29』
+CCTV,http://74.91.26.218:82/live/cctv17hd.m3u8$LR•IPV4•83『线路30』
+CCTV,http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub$LR•IPV4•83『线路31』
+CCTV,https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4•83『线路32』
+CCTV,https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4•83『线路33』
+CCTV,https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4•83『线路34』
+CCTV,https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8$LR•IPV4•83『线路35』
+CCTV,https://event.pull.hebtv.com/jishi/cp1.m3u8$LR•IPV4•83『线路36』
+CCTV,https://event.pull.hebtv.com/jishi/cp2.m3u8$LR•IPV4•83『线路37』
+CCTV,https://piccpndks.v.kcdnvip.com/audio/cctv6_2/index.m3u8$LR•IPV4•83『线路38』
+CCTV,https://live.eac-news.com/CCTV/streams/cctv6.m3u8$LR•IPV4•83『线路39』
+CCTV,https://cdnbarinas.tvzamora.com/cctv/index.m3u8$LR•IPV4•83『线路40』
+CCTV,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8$LR•IPV4•83『线路41』
+CCTV,http://go.bkpcp.top/mg/cctv13$LR•IPV4•83『线路42』
+CCTV,https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8$LR•IPV4•83『线路43』
+CCTV,https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/charlotte/G0055_009/playlist.m3u8$LR•IPV4•83『线路44』
+CCTV,https://solo.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8$LR•IPV4•83『线路45』
+CCTV,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p$LR•IPV4•83『线路46』
+CCTV,https://xykt-fix.github.io/Y77.m3u8$LR•IPV4•83『线路47』
+CCTV,https://iptv.yang-1989.xyz/cn/aqrp95.m3u8$LR•IPV4•83『线路48』
+CCTV,https://iptv.yang-1989.xyz/cn/rnvcud.m3u8$LR•IPV4•83『线路49』
+CCTV,https://iptv.yang-1989.xyz/cn/9daf7w.m3u8$LR•IPV4•83『线路50』
+CCTV,https://iptv.yang-1989.xyz/cn/ysnymb.m3u8$LR•IPV4•83『线路51』
+CCTV,https://iptv.yang-1989.xyz/cn/rd8hm7.m3u8$LR•IPV4•83『线路52』
+CCTV,https://iptv.yang-1989.xyz/cn/e3m3nn.m3u8$LR•IPV4•83『线路53』
+CCTV,https://iptv.yang-1989.xyz/cn/xhmp8z.m3u8$LR•IPV4•83『线路54』
+CCTV,https://iptv.yang-1989.xyz/cn/zw8fwj.m3u8$LR•IPV4•83『线路55』
+CCTV,https://iptv.yang-1989.xyz/cn/j3casj.m3u8$LR•IPV4•83『线路56』
+CCTV,https://iptv.yang-1989.xyz/cn/9wajnc.m3u8$LR•IPV4•83『线路57』
+CCTV,https://iptv.yang-1989.xyz/cn/9x53v4.m3u8$LR•IPV4•83『线路58』
+CCTV,https://iptv.yang-1989.xyz/cn/q7s3jj.m3u8$LR•IPV4•83『线路59』
+CCTV,https://iptv.yang-1989.xyz/cn/envehr.m3u8$LR•IPV4•83『线路60』
+CCTV,https://iptv.yang-1989.xyz/cn/zpynk2.m3u8$LR•IPV4•83『线路61』
+CCTV,https://iptv.yang-1989.xyz/cn/83v9e4.m3u8$LR•IPV4•83『线路62』
+CCTV,https://iptv.yang-1989.xyz/cn/zqpc9b.m3u8$LR•IPV4•83『线路63』
+CCTV,https://iptv.yang-1989.xyz/cn/dyvjc5.m3u8$LR•IPV4•83『线路64』
+CCTV,https://iptv.yang-1989.xyz/cn/5as3vt.m3u8$LR•IPV4•83『线路65』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226895/1.m3u8?$LR•IPV6•83『线路66』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226893/1.m3u8?$LR•IPV6•83『线路67』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226471/1.m3u8?$LR•IPV6•83『线路68』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226335/1.m3u8?$LR•IPV6•83『线路69』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226469/1.m3u8?$LR•IPV6•83『线路70』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226894/1.m3u8?$LR•IPV6•83『线路71』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226468/1.m3u8?$LR•IPV6•83『线路72』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226946/1.m3u8?$LR•IPV6•83『线路73』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226485/1.m3u8?$LR•IPV6•83『线路74』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226944/1.m3u8?$LR•IPV6•83『线路75』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226937/1.m3u8?$LR•IPV6•83『线路76』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226334/1.m3u8?$LR•IPV6•83『线路77』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226942/1.m3u8?$LR•IPV6•83『线路78』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226316/1.m3u8?$LR•IPV6•83『线路79』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226947/1.m3u8?$LR•IPV6•83『线路80』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226333/1.m3u8?$LR•IPV6•83『线路81』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227002/1.m3u8?$LR•IPV6•83『线路82』
+CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226318/1.m3u8?$LR•IPV6•83『线路83』
 
 浙江频道,#genre#
 象山综合,http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39$LR•IPV4
@@ -104,20 +96,19 @@ CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224
 钱江都市,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8$LR•IPV4
 上虞文化,http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed$LR•IPV4•2『线路1』
 上虞文化,http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8$LR•IPV4•2『线路2』
-云和新闻,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed$LR•IPV4•2『线路1』
-云和新闻,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8$LR•IPV4•2『线路2』
-兰溪新闻,http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8$LR•IPV4
-姚江文化,https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8$LR•IPV4
+云和新闻,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8$LR•IPV4
+兰溪新闻,http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed$LR•IPV4•2『线路1』
+兰溪新闻,http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8$LR•IPV4•2『线路2』
+姚江文化,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed$LR•IPV4•2『线路1』
+姚江文化,https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8$LR•IPV4•2『线路2』
 嵊州新闻,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8$LR•IPV4
 平湖新闻,http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed$LR•IPV4
-平湖民生,http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8$LR•IPV4•2『线路1』
-平湖民生,http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed$LR•IPV4•2『线路2』
+平湖民生,http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8$LR•IPV4
 开化新闻,http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed$LR•IPV4
 绍兴新闻,https://iptv.yang-1989.xyz/radio/7st4es.m3u8$LR•IPV4
 苍南新闻,https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8$LR•IPV4
 衢江新闻,http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed$LR•IPV4
-诸暨新闻,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed$LR•IPV4•2『线路1』
-诸暨新闻,https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8$LR•IPV4•2『线路2』
+诸暨新闻,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed$LR•IPV4
 象山新闻,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8$LR•IPV4
 青田电视,http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8$LR•IPV4
 
@@ -134,7 +125,8 @@ CCTV,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224
 功夫,http://live.metshop.top/huya/11352941?cdn=alicdn$LR•IPV4•2『线路2』
 
 4K频道,#genre#
-东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8$LR•IPV4
+东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8$LR•IPV4•2『线路1』
+东方卫视4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8$LR•IPV4•2『线路2』
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php$LR•IPV4
 南国都市4K,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de$LR•IPV4
 
@@ -166,8 +158,7 @@ RTHK32,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32$LR•IPV4
 电视剧频道,#genre#
 少年包青天第一部,https://live.metshop.top/huya/11352958$LR•IPV4
 少年包青天第三部,https://live.metshop.top/yy/1382736814$LR•IPV4
-爱情公寓,https://live.metshop.top/huya/11336726$LR•IPV4•2『线路1』
-爱情公寓,https://live.metshop.top/douyu/4105989$LR•IPV4•2『线路2』
+爱情公寓,https://live.metshop.top/huya/11336726$LR•IPV4
 雪豹,https://live.metshop.top/huya/29580970$LR•IPV4
 特种兵之火凤凰,https://live.metshop.top/huya/29982636$LR•IPV4
 士兵突击,https://live.metshop.top/huya/11342430$LR•IPV4
@@ -212,8 +203,11 @@ RTHK32,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32$LR•IPV4
 云浮综合,https://iptv.yang-1989.xyz/radio/jm6rub.m3u8$LR•IPV4
 
 河北频道,#genre#
-邯郸新闻,https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8$LR•IPV4•2『线路1』
-邯郸新闻,https://iptv.yang-1989.xyz/radio/ygpw2a.m3u8$LR•IPV4•2『线路2』
+邯郸新闻,https://iptv.yang-1989.xyz/radio/ygpw2a.m3u8$LR•IPV4•2『线路1』
+邯郸新闻,https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8$LR•IPV4•2『线路2』
+
+湖北频道,#genre#
+荆门新闻,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8$LR•IPV4
 
 地方频道,#genre#
 赣州新闻,https://iptv.yang-1989.xyz/radio/8jnrwq.m3u8$LR•IPV4
@@ -242,12 +236,13 @@ RTHK32,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32$LR•IPV4
 2018年春晚,https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTRfNDAzMDAxOTlfOTI4OTY2ODE2MTBfMF8z_b_B11a778e34390a21de42d407e94f45b91.mp4$LR•IPV4
 2019年春晚,https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTRfNDAzMDAxOTlfOTI4OTY2ODE2MTBfMF8z_b_B11a778e34390a21de42d407e94f45b91.mp4$LR•IPV4
 2024年春晚,https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8$LR•IPV4
+2025年春晚,https://svip.high24-playback.com/20250129/17159_7bca93c4/2000k/hls/mixed.m3u8$LR•IPV4
 
 港澳台,#genre#
 八大戏剧,http://61.221.215.25:8800/hls/39/index.m3u8$LR•IPV4
 Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv$LR•IPV4•3『线路1』
-Viutv,http://r.jdshipin.com/TcKr2$LR•IPV4•3『线路2』
-Viutv,https://iptv.yang-1989.xyz/hk/mk3ad6.m3u8$LR•IPV4•3『线路3』
+Viutv,https://iptv.yang-1989.xyz/hk/mk3ad6.m3u8$LR•IPV4•3『线路2』
+Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv2$LR•IPV4•3『线路3』
 RTHK31,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31$LR•IPV4
 澳视澳门,http://php.jdshipin.com:8880/TVOD/iptv.php?id=asam$LR•IPV4
 ASTRO AOD,http://php.jdshipin.com/TVOD/iptv.php?id=aod$LR•IPV4
@@ -280,11 +275,11 @@ NOW NEWS,http://cdn.163189.xyz/163189/now$LR•IPV4
 華視,https://iptv.yang-1989.xyz/ofiii/aben6u.m3u8$LR•IPV4•2『线路2』
 TVB无线新闻,http://r.jdshipin.com/CkuBd$LR•IPV4•2『线路1』
 TVB无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxw$LR•IPV4•2『线路2』
-凤凰卫视中文台,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv$LR•IPV4•2『线路1』
-凤凰卫视中文台,http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8$LR•IPV4•2『线路2』
+凤凰卫视中文台,http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8$LR•IPV4•2『线路1』
+凤凰卫视中文台,http://r.jdshipin.com/cCCzW$LR•IPV4•2『线路2』
 凤凰卫视资讯台,http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•4『线路1』
-凤凰卫视资讯台,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv$LR•IPV4•4『线路2』
-凤凰卫视资讯台,http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8$LR•IPV4•4『线路3』
+凤凰卫视资讯台,http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8$LR•IPV4•4『线路2』
+凤凰卫视资讯台,http://r.jdshipin.com/0Rp07$LR•IPV4•4『线路3』
 凤凰卫视资讯台,http://php.jdshipin.com/TVOD/iptv.php?id=fhzx$LR•IPV4•4『线路4』
 凤凰卫视香港台,http://r.jdshipin.com/NfC0f$LR•IPV4•3『线路1』
 凤凰卫视香港台,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk$LR•IPV4•3『线路2』
@@ -299,29 +294,34 @@ TVB无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxw$LR•IPV4•2『�
 (卖)(变)音乐欣赏,http://61.221.215.25:8800/hls/49/index.m3u8$LR•IPV4
 
 天津频道,#genre#
-天津,http://112.123.243.37:50085/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•23『线路1』
-天津,http://110.72.84.47:808/hls/1009/index.m3u8$LR•IPV4•23『线路2』
-天津,http://110.72.84.64:808/hls/1009/index.m3u8$LR•IPV4•23『线路3』
-天津,http://110.72.84.44:808/hls/1009/index.m3u8$LR•IPV4•23『线路4』
-天津,http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•23『线路5』
-天津,http://218.13.139.26:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•23『线路6』
-天津,http://124.90.45.52:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•23『线路7』
-天津,http://119.39.9.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•23『线路8』
-天津,http://110.72.84.47:808/hls/20/index.m3u8$LR•IPV4•23『线路9』
-天津,http://110.72.84.44:808/hls/20/index.m3u8$LR•IPV4•23『线路10』
-天津,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8$LR•IPV4•23『线路11』
-天津,https://iptv.yang-1989.xyz/radio/e74waz.m3u8$LR•IPV4•23『线路12』
-天津,https://iptv.yang-1989.xyz/radio/tascsu.m3u8$LR•IPV4•23『线路13』
-天津,https://iptv.yang-1989.xyz/radio/rt4tv5.m3u8$LR•IPV4•23『线路14』
-天津,https://iptv.yang-1989.xyz/radio/qkrkwd.m3u8$LR•IPV4•23『线路15』
-天津,https://iptv.yang-1989.xyz/radio/ju27rq.m3u8$LR•IPV4•23『线路16』
-天津,https://iptv.yang-1989.xyz/radio/kfa4f5.m3u8$LR•IPV4•23『线路17』
-天津,https://iptv.yang-1989.xyz/radio/4hbb6u.m3u8$LR•IPV4•23『线路18』
-天津,https://iptv.yang-1989.xyz/radio/3crhe6.m3u8$LR•IPV4•23『线路19』
-天津,https://iptv.yang-1989.xyz/radio/jh2er7.m3u8$LR•IPV4•23『线路20』
-天津,https://iptv.yang-1989.xyz/radio/kutgzv.m3u8$LR•IPV4•23『线路21』
-天津,https://iptv.yang-1989.xyz/radio/f2f2e4.m3u8$LR•IPV4•23『线路22』
-天津,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226954/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Eaf3wyULP1h575eM_4ByMDg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$LR•IPV6•23『线路23』
+天津,http://110.72.84.47:808/hls/1009/index.m3u8$LR•IPV4•28『线路1』
+天津,http://110.72.84.44:808/hls/1009/index.m3u8$LR•IPV4•28『线路2』
+天津,http://113.195.172.192:1808/hls/192/index.m3u8$LR•IPV4•28『线路3』
+天津,http://198.204.228.26/live/tjwshd.m3u8$LR•IPV4•28『线路4』
+天津,http://192.151.150.154/live/tjwshd.m3u8$LR•IPV4•28『线路5』
+天津,http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•28『线路6』
+天津,http://110.72.84.64:808/hls/1009/index.m3u8$LR•IPV4•28『线路7』
+天津,http://219.147.245.238:25480/newlive/live/hls/95/live.m3u8$LR•IPV4•28『线路8』
+天津,http://120.198.95.220:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&down=1$LR•IPV4•28『线路9』
+天津,http://36.136.38.87:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•28『线路10』
+天津,http://119.39.9.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•28『线路11』
+天津,http://60.13.52.236:65500/newlive/live/hls/28/live.m3u8$LR•IPV4•28『线路12』
+天津,http://110.72.84.44:808/hls/20/index.m3u8$LR•IPV4•28『线路13』
+天津,http://110.72.84.47:808/hls/20/index.m3u8$LR•IPV4•28『线路14』
+天津,http://110.72.84.64:808/hls/20/index.m3u8$LR•IPV4•28『线路15』
+天津,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8$LR•IPV4•28『线路16』
+天津,https://iptv.yang-1989.xyz/radio/e74waz.m3u8$LR•IPV4•28『线路17』
+天津,https://iptv.yang-1989.xyz/radio/tascsu.m3u8$LR•IPV4•28『线路18』
+天津,https://iptv.yang-1989.xyz/radio/rt4tv5.m3u8$LR•IPV4•28『线路19』
+天津,https://iptv.yang-1989.xyz/radio/qkrkwd.m3u8$LR•IPV4•28『线路20』
+天津,https://iptv.yang-1989.xyz/radio/ju27rq.m3u8$LR•IPV4•28『线路21』
+天津,https://iptv.yang-1989.xyz/radio/kfa4f5.m3u8$LR•IPV4•28『线路22』
+天津,https://iptv.yang-1989.xyz/radio/4hbb6u.m3u8$LR•IPV4•28『线路23』
+天津,https://iptv.yang-1989.xyz/radio/3crhe6.m3u8$LR•IPV4•28『线路24』
+天津,https://iptv.yang-1989.xyz/radio/jh2er7.m3u8$LR•IPV4•28『线路25』
+天津,https://iptv.yang-1989.xyz/radio/kutgzv.m3u8$LR•IPV4•28『线路26』
+天津,https://iptv.yang-1989.xyz/radio/f2f2e4.m3u8$LR•IPV4•28『线路27』
+天津,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226954/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Eaf3wyULP1h575eM_4ByMDg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$LR•IPV6•28『线路28』
 
 甘肃频道,#genre#
 西峰综合,https://play.kankanlive.com/live/1683944827526991.m3u8$LR•IPV4
@@ -340,6 +340,10 @@ TVB无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxw$LR•IPV4•2『�
 
 吉林频道,#genre#
 长白山电视台,http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild$LR•IPV4
+
+云南频道,#genre#
+云南都市,https://hwapi.yntv.net/62hdvf/rjwt14.m3u8$LR•IPV4
+云南娱乐,https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8$LR•IPV4
 
 音乐频道,#genre#
 音乐广播,https://iptv.yang-1989.xyz/radio/rt8zm7.m3u8$LR•IPV4•121『线路1』
@@ -483,23 +487,20 @@ TVB无线新闻,http://php.jdshipin.com/TVOD/iptv.php?id=wxxw$LR•IPV4•2『�
 4K超清,https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8$LR•IPV4•16『线路10』
 4K超清,https://deltatesttatasky.akamaized.net/out/i/968284.m3u8$LR•IPV4•16『线路11』
 4K超清,https://m3uworld4k.paid4k.workers.dev/index.m3u8$LR•IPV4•16『线路12』
-4K超清,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8$LR•IPV4•16『线路13』
-4K超清,https://event.pull.hebtv.com:443/live/live101.m3u8$LR•IPV4•16『线路14』
-4K超清,http://cdn6.163189.xyz/163189/fct4k$LR•IPV4•16『线路15』
-4K超清,https://iptv.yang-1989.xyz/hk/bpnftp.m3u8$LR•IPV4•16『线路16』
+4K超清,https://iptv.yang-1989.xyz/hk/bpnftp.m3u8$LR•IPV4•16『线路13』
+4K超清,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8$LR•IPV4•16『线路14』
+4K超清,https://event.pull.hebtv.com:443/live/live101.m3u8$LR•IPV4•16『线路15』
+4K超清,http://cdn6.163189.xyz/163189/fct4k$LR•IPV4•16『线路16』
 睛彩青少,https://iptv.yang-1989.xyz/migu/g4bueu.m3u8$LR•IPV4
 睛彩广场,https://iptv.yang-1989.xyz/migu/kad2c3.m3u8$LR•IPV4
 睛彩竞技,https://iptv.yang-1989.xyz/migu/u28nuq.m3u8$LR•IPV4
 睛彩篮球,https://iptv.yang-1989.xyz/migu/w4kq99.m3u8$LR•IPV4
 NewTV动作电影,http://live.metshop.top/huya/11602077?cdn=alicdn$LR•IPV4
-金鹰卡通,http://101.66.194.151:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•8『线路1』
-金鹰卡通,http://101.66.199.201:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•8『线路2』
-金鹰卡通,http://101.66.194.75:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•8『线路3』
-金鹰卡通,http://101.66.198.48:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•8『线路4』
-金鹰卡通,http://101.66.195.54:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•8『线路5』
-金鹰卡通,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Njc5MjQ0NiZ1dWlkPTE0ZDA3MmE0ODJkMTQxM2M5NjFmYThmMjhlMDk2ZGJhJnM9YTliOWUwZTg1OWNmNTA5Njg5ZjI2MGU2MTZjNjRjMWMmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYKTMPP360.m3u8$LR•IPV4•8『线路6』
-金鹰卡通,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NjYwMTY0NyZ1dWlkPTMzOTQxNmMzZTc5ZDE3MWEyMjJiY2EwZDFjNTQ0MGI1LTZhMGUyNjM3JnM9YzUyMmYwOWFjMWFjMmUyOTBmNmM1MGNlODZjM2IyMDImdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYKTMPP360.m3u8$LR•IPV4•8『线路7』
-金鹰卡通,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Njc0NTY0NSZ1dWlkPWVkOTRiYmRmY2JlYTQ5ZmI5OWRjMjNiY2UyMTM5Nzg2JnM9NTM4OTliZDNiZTE3YWJiMGZjYzVhZDYxNDRiNTljYzYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYKTMPP360.m3u8$LR•IPV4•8『线路8』
+金鹰卡通,http://124.228.160.3:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•4『线路1』
+金鹰卡通,http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTY3OTYwNDUmdXVpZD0zNzVkZTg4NmU1MmE0YmMwOGQwZTYzOTBmNDBlNzBkNSZzPTA3ZWU0NTRhNWI2YmE3NWE3ZDljZGJhNDdhZjVhZTc0JnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/JYKTMPP360.m3u8$LR•IPV4•4『线路2』
+金鹰卡通,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2ODI0ODQ3JnV1aWQ9Y2I4YzU1M2EzZmE2NGViZDkyMTdmZGUxMDZkNWQ4Mzkmcz1jZDg1OGJkNzZlOWQwMzlhOTdjNGNhZWM2MGNiYTg3YiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8$LR•IPV4•4『线路3』
+金鹰卡通,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2Nzc0NDQ2JnV1aWQ9NjVlYTBjZGYzYjhmYjExMDVjMTM2NjM3NTgzZGFkNTktNmEwZTI2Mzcmcz1lYzA3MzQyNDk5MmM4YWZlZjBkMzQ4Y2M5OWI1NmY5MyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8$LR•IPV4•4『线路4』
+金鹰纪实,https://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NjgyNDgzOCZ1dWlkPTcxOTYyYTdhN2E2MzRkNmViODVjM2Q5Zjc3Y2E2MTZmJnM9ZmI5YzQxYTljMjM0ODQzMzdhNjZhMTA1ZDE2M2IyYTgmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYJSMPP360.m3u8$LR•IPV4
 
 •特色,#genre#
 Deluxe Lounge HD「自然」,https://jmp2.uk/stvp-CHAJ0500413A$LR•IPV4
@@ -541,8 +542,8 @@ MTV Spankin,https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8$LR•IPV4•2『�
 MTV Spankin,https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8$LR•IPV4•2『线路2』
 
 •影视,#genre#
-「解说」电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5Njc5MjQ2MiZ1dWlkPWE3MjhjYmE3MWYyMDQ5ZGFiMTJhYTExZTRmY2IwMzZjJnM9OTYwNjA4MDgxMGRmMmVlMWM3YmZjMzdiN2FiYTEwY2QmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8$LR•IPV4•2『线路1』
-「解说」电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5Njc0NTY2MSZ1dWlkPTljOGY0ZjVhNzE2YzQ1NmVhODkyZGI2MzY3NzRhMzNkJnM9YzEyN2E1OGIxNzhhNjI2MGJkZGM2YTViNGU4ZTI5NTYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8$LR•IPV4•2『线路2』
+「解说」电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NjgyNDg2MyZ1dWlkPTIwMmY0OTdiODEyODQ5MDU5MDUxZGMyMzI4NGY0NjM4JnM9MzVmZDU5NTFiMWE0OTQ3NzZiZWIxZTlhNGRkZGU5YWQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8$LR•IPV4•2『线路1』
+「解说」电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5Njc5NjA2MSZ1dWlkPTc3ZjA4Yzg3ZDYyMTQ0NTdiODE3MWNjNWY5YWFkMTYxJnM9MGIwODRiZjNkNTQzMGQ1ZjhjNDNhY2JiMTRlYTQ3ZTgmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8$LR•IPV4•2『线路2』
 「轮播」成龙,https://live.metshop.top/huya/11342386$LR•IPV4
 T-ARA,https://stream.ottlive.co.in/taratv/index.m3u8$LR•IPV4
 
@@ -598,25 +599,28 @@ T-ARA,https://stream.ottlive.co.in/taratv/index.m3u8$LR•IPV4
 「KH」 Persiana Family,https://familyhls.persiana.live/hls/stream.m3u8$LR•IPV4
 「KH」 Persiana Nostalgia,https://noshls.persiana.live/hls/stream.m3u8$LR•IPV4
 「KH」 Persiana Iranian,https://irhls.persiana.live/hls/stream.m3u8$LR•IPV4
-「KH」 TVR,http://103.18.181.69:1935/golive/livestream/playlist.m3u8$LR•IPV4•19『线路1』
-「KH」 TVR,https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8$LR•IPV4•19『线路2』
-「KH」 TVR,https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8$LR•IPV4•19『线路3』
-「KH」 TVR,https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8$LR•IPV4•19『线路4』
-「KH」 TVR,https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8$LR•IPV4•19『线路5』
-「KH」 TVR,https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8$LR•IPV4•19『线路6』
-「KH」 TVR,https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8$LR•IPV4•19『线路7』
-「KH」 TVR,https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8$LR•IPV4•19『线路8』
-「KH」 TVR,https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8$LR•IPV4•19『线路9』
-「KH」 TVR,https://tvr-tvrmoldova.cdn.zitec.com/live/tvrmoldova/main.m3u8$LR•IPV4•19『线路10』
-「KH」 TVR,https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8$LR•IPV4•19『线路11』
-「KH」 TVR,https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8$LR•IPV4•19『线路12』
-「KH」 TVR,https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8$LR•IPV4•19『线路13』
-「KH」 TVR,https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8$LR•IPV4•19『线路14』
-「KH」 TVR,https://unlimited1-us.dps.live/tvr/tvr.smil/playlist.m3u8$LR•IPV4•19『线路15』
-「KH」 TVR,https://streamtv.cdn.dvmr.fr/TVR/ngrp:tvr.stream_all/master.m3u8$LR•IPV4•19『线路16』
-「KH」 TVR,https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8$LR•IPV4•19『线路17』
-「KH」 TVR,https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8$LR•IPV4•19『线路18』
-「KH」 TVR,https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8$LR•IPV4•19『线路19』
+「KH」 TVR,http://103.18.181.69:1935/golive/livestream/playlist.m3u8$LR•IPV4•22『线路1』
+「KH」 TVR,https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8$LR•IPV4•22『线路2』
+「KH」 TVR,https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8$LR•IPV4•22『线路3』
+「KH」 TVR,https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8$LR•IPV4•22『线路4』
+「KH」 TVR,https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8$LR•IPV4•22『线路5』
+「KH」 TVR,https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8$LR•IPV4•22『线路6』
+「KH」 TVR,https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8$LR•IPV4•22『线路7』
+「KH」 TVR,https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8$LR•IPV4•22『线路8』
+「KH」 TVR,https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8$LR•IPV4•22『线路9』
+「KH」 TVR,https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8$LR•IPV4•22『线路10』
+「KH」 TVR,https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8$LR•IPV4•22『线路11』
+「KH」 TVR,https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8$LR•IPV4•22『线路12』
+「KH」 TVR,https://tvr-tvrmoldova.cdn.zitec.com/live/tvrmoldova/main.m3u8$LR•IPV4•22『线路13』
+「KH」 TVR,https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8$LR•IPV4•22『线路14』
+「KH」 TVR,https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8$LR•IPV4•22『线路15』
+「KH」 TVR,https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8$LR•IPV4•22『线路16』
+「KH」 TVR,https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8$LR•IPV4•22『线路17』
+「KH」 TVR,https://unlimited1-us.dps.live/tvr/tvr.smil/playlist.m3u8$LR•IPV4•22『线路18』
+「KH」 TVR,https://streamtv.cdn.dvmr.fr/TVR/ngrp:tvr.stream_all/master.m3u8$LR•IPV4•22『线路19』
+「KH」 TVR,https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8$LR•IPV4•22『线路20』
+「KH」 TVR,https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8$LR•IPV4•22『线路21』
+「KH」 TVR,https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8$LR•IPV4•22『线路22』
 「US」 WOW TV,https://cdn-edge1.cef-technology.com/wow/wow_tv/playlist.m3u8$LR•IPV4
 RT News,https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8$LR•IPV4
 
@@ -738,41 +742,42 @@ TVK,https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8$LR•IPV
 TVK,https://air.tvk6.ru/tvk24/playlist.m3u8$LR•IPV4•5『线路3』
 TVK,https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8$LR•IPV4•5『线路4』
 TVK,https://stream.tvkstella.pl/stella/stella.m3u8$LR•IPV4•5『线路5』
-UK,http://45.153.96.44:8001$LR•IPV4•35『线路1』
-UK,https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8$LR•IPV4•35『线路2』
-UK,https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8$LR•IPV4•35『线路3』
-UK,http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8$LR•IPV4•35『线路4』
-UK,https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8$LR•IPV4•35『线路5』
-UK,https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8$LR•IPV4•35『线路6』
-UK,https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8$LR•IPV4•35『线路7』
-UK,https://jmp2.uk/stvp-IN3000846P$LR•IPV4•35『线路8』
-UK,https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8$LR•IPV4•35『线路9』
-UK,https://neotv.ottlive.co.in/gtcpunjabiuk/index.m3u8$LR•IPV4•35『线路10』
-UK,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8$LR•IPV4•35『线路11』
-UK,https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8$LR•IPV4•35『线路12』
-UK,https://faithnow-hls.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8$LR•IPV4•35『线路13』
-UK,https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:lwukweb.smil/playlist.m3u8$LR•IPV4•35『线路14』
-UK,https://d34z4embz0hjf6.cloudfront.net/out/v1/7ac2789ff9a544a49337d1ffc54ce61c/index.m3u8$LR•IPV4•35『线路15』
-UK,https://live-tbn-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/tbn-live/manifest.m3u8$LR•IPV4•35『线路16』
-UK,https://jmp2.uk/plu-5e8db96bccae160007c71eec.m3u8$LR•IPV4•35『线路17』
-UK,https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8$LR•IPV4•35『线路18』
-UK,https://jmp2.uk/plu-692edd6bdb8695f63e14f3b9.m3u8$LR•IPV4•35『线路19』
-UK,https://jmp2.uk/plu-692edc78d52ea9e4858cf78f.m3u8$LR•IPV4•35『线路20』
-UK,https://jmp2.uk/plu-692edcff77f0147d69f19498.m3u8$LR•IPV4•35『线路21』
-UK,https://amg00276-amg00276c11-rakuten-uk-3446.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-dogthebountyhunterall-rakutenuk/playlist.m3u8$LR•IPV4•35『线路22』
-UK,https://jmp2.uk/plu-5dc2ba1a9c91420009db4858.m3u8$LR•IPV4•35『线路23』
-UK,https://jmp2.uk/plu-5bd05b4694d45d266bc951f2.m3u8$LR•IPV4•35『线路24』
-UK,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8$LR•IPV4•35『线路25』
-UK,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8$LR•IPV4•35『线路26』
-UK,https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8$LR•IPV4•35『线路27』
-UK,https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8$LR•IPV4•35『线路28』
-UK,https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8$LR•IPV4•35『线路29』
-UK,https://the-pet-collective-international-gb.samsung.wurl.tv/playlist.m3u8$LR•IPV4•35『线路30』
-UK,https://all3media-soreal-1-gb.samsung.wurl.tv/playlist.m3u8$LR•IPV4•35『线路31』
-UK,https://failarmy-international-gb.samsung.wurl.tv/playlist.m3u8$LR•IPV4•35『线路32』
-UK,https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8$LR•IPV4•35『线路33』
-UK,https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8$LR•IPV4•35『线路34』
-UK,https://ntd02.akamaized.net/NTD-UK/index.m3u8$LR•IPV4•35『线路35』
+UK,http://45.153.96.44:8001$LR•IPV4•36『线路1』
+UK,https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8$LR•IPV4•36『线路2』
+UK,https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8$LR•IPV4•36『线路3』
+UK,http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8$LR•IPV4•36『线路4』
+UK,https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8$LR•IPV4•36『线路5』
+UK,https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8$LR•IPV4•36『线路6』
+UK,https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8$LR•IPV4•36『线路7』
+UK,https://jmp2.uk/stvp-IN3000846P$LR•IPV4•36『线路8』
+UK,https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8$LR•IPV4•36『线路9』
+UK,https://neotv.ottlive.co.in/gtcpunjabiuk/index.m3u8$LR•IPV4•36『线路10』
+UK,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8$LR•IPV4•36『线路11』
+UK,https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8$LR•IPV4•36『线路12』
+UK,https://faithnow-hls.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8$LR•IPV4•36『线路13』
+UK,https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:lwukweb.smil/playlist.m3u8$LR•IPV4•36『线路14』
+UK,https://d34z4embz0hjf6.cloudfront.net/out/v1/7ac2789ff9a544a49337d1ffc54ce61c/index.m3u8$LR•IPV4•36『线路15』
+UK,https://live-tbn-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/tbn-live/manifest.m3u8$LR•IPV4•36『线路16』
+UK,https://jmp2.uk/plu-5e8db96bccae160007c71eec.m3u8$LR•IPV4•36『线路17』
+UK,https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8$LR•IPV4•36『线路18』
+UK,https://jmp2.uk/plu-692edd6bdb8695f63e14f3b9.m3u8$LR•IPV4•36『线路19』
+UK,https://jmp2.uk/plu-692edc78d52ea9e4858cf78f.m3u8$LR•IPV4•36『线路20』
+UK,https://jmp2.uk/plu-692edcff77f0147d69f19498.m3u8$LR•IPV4•36『线路21』
+UK,https://amg00276-amg00276c11-rakuten-uk-3446.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-dogthebountyhunterall-rakutenuk/playlist.m3u8$LR•IPV4•36『线路22』
+UK,https://jmp2.uk/plu-5dc2ba1a9c91420009db4858.m3u8$LR•IPV4•36『线路23』
+UK,https://jmp2.uk/plu-5bd05b4694d45d266bc951f2.m3u8$LR•IPV4•36『线路24』
+UK,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8$LR•IPV4•36『线路25』
+UK,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8$LR•IPV4•36『线路26』
+UK,https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8$LR•IPV4•36『线路27』
+UK,https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8$LR•IPV4•36『线路28』
+UK,https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8$LR•IPV4•36『线路29』
+UK,https://the-pet-collective-international-gb.samsung.wurl.tv/playlist.m3u8$LR•IPV4•36『线路30』
+UK,https://all3media-soreal-1-gb.samsung.wurl.tv/playlist.m3u8$LR•IPV4•36『线路31』
+UK,https://failarmy-international-gb.samsung.wurl.tv/playlist.m3u8$LR•IPV4•36『线路32』
+UK,https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8$LR•IPV4•36『线路33』
+UK,https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8$LR•IPV4•36『线路34』
+UK,https://ntd02.akamaized.net/NTD-UK/index.m3u8$LR•IPV4•36『线路35』
+UK,https://tv.phil.rocks/live/stream.m3u8$LR•IPV4•36『线路36』
 US,http://138.121.15.230:9002/DEPELICULA/index.m3u8$LR•IPV4•13『线路1』
 US,https://stream.smotrim.ru/hls/planeta_rtr_usa/playlist.m3u8?entity=channel&id=513&sign=3ac5d8e2db71ef7fc3d4becbff7512d8$LR•IPV4•13『线路2』
 US,https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8$LR•IPV4•13『线路3』
@@ -920,8 +925,7 @@ Nolly Africa HD,https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-
 古天乐电影,https://live.metshop.top/huya/29982675$LR•IPV4
 周星驰电影,https://live.metshop.top/huya/11342412$LR•IPV4
 大时代,https://live.metshop.top/huya/23865161$LR•IPV4
-寻秦记,https://live.metshop.top/huya/29465848$LR•IPV4•2『线路1』
-寻秦记,https://live.metshop.top/huya/30080146$LR•IPV4•2『线路2』
+寻秦记,https://live.metshop.top/huya/30080146$LR•IPV4
 强森电影,https://live.metshop.top/huya/21059581$LR•IPV4
 怪兽电影,https://live.metshop.top/huya/21059577$LR•IPV4
 战争电影,https://live.metshop.top/huya/21059574$LR•IPV4
@@ -961,9 +965,8 @@ Nolly Africa HD,https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-
 电影贺岁,http://live.metshop.top/huya/11601971?cdn=alicdn$LR•IPV4
 电影高分动作,http://live.metshop.top/huya/11352884?cdn=alicdn$LR•IPV4
 CinemaWorld,http://antm.dynu.net:14285/rtp/232.84.1.44:8244$LR•IPV4
-浙江教科影视,http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8$LR•IPV4•2『线路1』
-浙江教科影视,https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8$LR•IPV4•2『线路2』
-BRIDGE Classic,http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8$LR•IPV4
+浙江教科影视,http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8$LR•IPV4
+BRIDGE Classic,https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv$LR•IPV4
 Classic TV Crime Drama,https://jmp2.uk/plu-61325c4f982acd000723287e.m3u8$LR•IPV4•2『线路1』
 Classic TV Crime Drama,https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8$LR•IPV4•2『线路2』
 Classic TV Drama,https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8$LR•IPV4
@@ -989,7 +992,7 @@ AMC Latin America,http://170.83.49.66:8083/AMCHD/index.m3u8$LR•IPV4•2『线�
 Asianet Movies HD,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8$LR•IPV4
 AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts$LR•IPV4
 AXN Black Poland,http://185.227.34.179:8080/axn-black/index.m3u8$LR•IPV4
-AXN Black Romania,https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8$LR•IPV4
+AXN Black Romania,http://92.83.151.161:8808/play/a053/index.m3u8$LR•IPV4
 AXN CEE Bulgary,http://85.11.144.9:4222/AXN$LR•IPV4
 AXN Latin America,http://138.121.15.230:9002/AXN/index.m3u8$LR•IPV4•3『线路1』
 AXN Latin America,http://181.78.8.199:8000/play/a0cu/index.m3u8$LR•IPV4•3『线路2』
@@ -1111,70 +1114,69 @@ TVE Star HD,https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_10
 三国,https://live.metshop.top/douyu/5908256$LR•IPV4•3『线路3』
 
 优质个源,#genre#
-纪录,http://125.227.210.55:1004/VideoInput/play.ts$LR•IPV4•64『线路1』
-纪录,http://213.91.179.28:8000/play/a044$LR•IPV4•64『线路2』
-纪录,http://192.99.186.30/stream/68/index.m3u8$LR•IPV4•64『线路3』
-纪录,http://88.212.7.14/live/discovery_hungary/index.m3u8$LR•IPV4•64『线路4』
-纪录,http://102.129.186.182:81/discovery/index.m3u8$LR•IPV4•64『线路5』
-纪录,http://46.149.222.219:18002/discoverychannel$LR•IPV4•64『线路6』
-纪录,http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8$LR•IPV4•64『线路7』
-纪录,http://45.171.64.30:6060/play/a032/index.m3u8$LR•IPV4•64『线路8』
-纪录,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8$LR•IPV4•64『线路9』
-纪录,http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8$LR•IPV4•64『线路10』
-纪录,http://168.196.127.137:6001/play/a097/index.m3u8$LR•IPV4•64『线路11』
-纪录,http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8$LR•IPV4•64『线路12』
-纪录,http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8$LR•IPV4•64『线路13』
-纪录,http://181.224.200.5:2277/play/a0bj/index.m3u8$LR•IPV4•64『线路14』
-纪录,http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8$LR•IPV4•64『线路15』
-纪录,http://181.224.200.5:2277/play/a00o/index.m3u8$LR•IPV4•64『线路16』
-纪录,http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8$LR•IPV4•64『线路17』
-纪录,http://38.224.231.176:8000/play/a01j/index.m3u8$LR•IPV4•64『线路18』
-纪录,http://38.134.250.110:8000/play/a003/index.m3u8$LR•IPV4•64『线路19』
-纪录,http://125.210.152.18:9090/live/FXZL_750.m3u8$LR•IPV4•64『线路20』
-纪录,http://192.99.186.30/stream/81/index.m3u8$LR•IPV4•64『线路21』
-纪录,http://88.212.7.14/live/id_hun/index.m3u8$LR•IPV4•64『线路22』
-纪录,http://212.5.144.156:8080/id/index.m3u8$LR•IPV4•64『线路23』
-纪录,http://38.250.174.39:8199/play/a03f/index.m3u8$LR•IPV4•64『线路24』
-纪录,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8$LR•IPV4•64『线路25』
-纪录,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8$LR•IPV4•64『线路26』
-纪录,http://41.205.93.154/ESPNNEWS/index.m3u8$LR•IPV4•64『线路27』
-纪录,http://38.134.250.110:8000/play/a01y/index.m3u8$LR•IPV4•64『线路28』
-纪录,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8$LR•IPV4•64『线路29』
-纪录,http://213.91.179.28:8000/play/a05r$LR•IPV4•64『线路30』
-纪录,http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8$LR•IPV4•64『线路31』
-纪录,http://88.212.7.14/live/animal_hun/index.m3u8$LR•IPV4•64『线路32』
-纪录,http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8$LR•IPV4•64『线路33』
-纪录,http://190.128.214.97:64333/play/a01n/index.m3u8$LR•IPV4•64『线路34』
-纪录,http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8$LR•IPV4•64『线路35』
-纪录,http://88.212.7.14/live/tlc_hungary/index.m3u8$LR•IPV4•64『线路36』
-纪录,http://91.235.165.117:8001/play/a08f/index.m3u8$LR•IPV4•64『线路37』
-纪录,http://38.134.250.110:8000/play/a00n/index.m3u8$LR•IPV4•64『线路38』
-纪录,http://79.127.238.228:14433$LR•IPV4•64『线路39』
-纪录,http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8$LR•IPV4•64『线路40』
-纪录,http://46.244.99.71:8181/stream/18/index.m3u8$LR•IPV4•64『线路41』
-纪录,http://88.212.7.14/live/hgtv_hun/index.m3u8$LR•IPV4•64『线路42』
-纪录,http://38.87.224.19:2220/play/a01p/index.m3u8$LR•IPV4•64『线路43』
-纪录,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8$LR•IPV4•64『线路44』
-纪录,https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8$LR•IPV4•64『线路45』
-纪录,https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8$LR•IPV4•64『线路46』
-纪录,https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8$LR•IPV4•64『线路47』
-纪录,https://iptv.yang-1989.xyz/cn/zzqyz8.m3u8$LR•IPV4•64『线路48』
-纪录,https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732$LR•IPV4•64『线路49』
-纪录,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8$LR•IPV4•64『线路50』
-纪录,https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8$LR•IPV4•64『线路51』
-纪录,http://antm.dynu.net:14285/rtp/232.84.1.47:8262$LR•IPV4•64『线路52』
-纪录,https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985$LR•IPV4•64『线路53』
-纪录,https://cdnbarinas.tvzamora.com/homehealth/index.m3u8$LR•IPV4•64『线路54』
-纪录,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8$LR•IPV4•64『线路55』
-纪录,https://cdnbarinas.tvzamora.com/dscience/index.m3u8$LR•IPV4•64『线路56』
-纪录,https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8$LR•IPV4•64『线路57』
-纪录,https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8$LR•IPV4•64『线路58』
-纪录,https://wer.hopslan.com/tlcX/index.m3u8$LR•IPV4•64『线路59』
-纪录,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8$LR•IPV4•64『线路60』
-纪录,https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8$LR•IPV4•64『线路61』
-纪录,https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8$LR•IPV4•64『线路62』
-纪录,http://tvsen7.aynascope.net/hgtv/index.m3u8$LR•IPV4•64『线路63』
-纪录,https://freem3u.xyz/api/live/play.m3u8?vid=99$LR•IPV4•64『线路64』
+纪录,http://125.227.210.55:1004/VideoInput/play.ts$LR•IPV4•63『线路1』
+纪录,http://213.91.179.28:8000/play/a044$LR•IPV4•63『线路2』
+纪录,http://192.99.186.30/stream/68/index.m3u8$LR•IPV4•63『线路3』
+纪录,http://88.212.7.14/live/discovery_hungary/index.m3u8$LR•IPV4•63『线路4』
+纪录,http://102.129.186.182:81/discovery/index.m3u8$LR•IPV4•63『线路5』
+纪录,http://46.149.222.219:18002/discoverychannel$LR•IPV4•63『线路6』
+纪录,http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8$LR•IPV4•63『线路7』
+纪录,http://45.171.64.30:6060/play/a032/index.m3u8$LR•IPV4•63『线路8』
+纪录,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8$LR•IPV4•63『线路9』
+纪录,http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8$LR•IPV4•63『线路10』
+纪录,http://168.196.127.137:6001/play/a097/index.m3u8$LR•IPV4•63『线路11』
+纪录,http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8$LR•IPV4•63『线路12』
+纪录,http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8$LR•IPV4•63『线路13』
+纪录,http://181.224.200.5:2277/play/a0bj/index.m3u8$LR•IPV4•63『线路14』
+纪录,http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8$LR•IPV4•63『线路15』
+纪录,http://181.224.200.5:2277/play/a00o/index.m3u8$LR•IPV4•63『线路16』
+纪录,http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8$LR•IPV4•63『线路17』
+纪录,http://38.224.231.176:8000/play/a01j/index.m3u8$LR•IPV4•63『线路18』
+纪录,http://38.134.250.110:8000/play/a003/index.m3u8$LR•IPV4•63『线路19』
+纪录,http://125.210.152.18:9090/live/FXZL_750.m3u8$LR•IPV4•63『线路20』
+纪录,http://192.99.186.30/stream/81/index.m3u8$LR•IPV4•63『线路21』
+纪录,http://88.212.7.14/live/id_hun/index.m3u8$LR•IPV4•63『线路22』
+纪录,http://212.5.144.156:8080/id/index.m3u8$LR•IPV4•63『线路23』
+纪录,http://38.250.174.39:8199/play/a03f/index.m3u8$LR•IPV4•63『线路24』
+纪录,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8$LR•IPV4•63『线路25』
+纪录,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8$LR•IPV4•63『线路26』
+纪录,http://41.205.93.154/ESPNNEWS/index.m3u8$LR•IPV4•63『线路27』
+纪录,http://38.134.250.110:8000/play/a01y/index.m3u8$LR•IPV4•63『线路28』
+纪录,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8$LR•IPV4•63『线路29』
+纪录,http://213.91.179.28:8000/play/a05r$LR•IPV4•63『线路30』
+纪录,http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8$LR•IPV4•63『线路31』
+纪录,http://88.212.7.14/live/animal_hun/index.m3u8$LR•IPV4•63『线路32』
+纪录,http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8$LR•IPV4•63『线路33』
+纪录,http://190.128.214.97:64333/play/a01n/index.m3u8$LR•IPV4•63『线路34』
+纪录,http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8$LR•IPV4•63『线路35』
+纪录,http://88.212.7.14/live/tlc_hungary/index.m3u8$LR•IPV4•63『线路36』
+纪录,http://91.235.165.117:8001/play/a08f/index.m3u8$LR•IPV4•63『线路37』
+纪录,http://38.134.250.110:8000/play/a00n/index.m3u8$LR•IPV4•63『线路38』
+纪录,http://79.127.238.228:14433$LR•IPV4•63『线路39』
+纪录,http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8$LR•IPV4•63『线路40』
+纪录,http://46.244.99.71:8181/stream/18/index.m3u8$LR•IPV4•63『线路41』
+纪录,http://88.212.7.14/live/hgtv_hun/index.m3u8$LR•IPV4•63『线路42』
+纪录,http://38.87.224.19:2220/play/a01p/index.m3u8$LR•IPV4•63『线路43』
+纪录,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8$LR•IPV4•63『线路44』
+纪录,https://iptv.yang-1989.xyz/cn/zzqyz8.m3u8$LR•IPV4•63『线路45』
+纪录,https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8$LR•IPV4•63『线路46』
+纪录,https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8$LR•IPV4•63『线路47』
+纪录,https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732$LR•IPV4•63『线路48』
+纪录,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8$LR•IPV4•63『线路49』
+纪录,https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8$LR•IPV4•63『线路50』
+纪录,http://antm.dynu.net:14285/rtp/232.84.1.47:8262$LR•IPV4•63『线路51』
+纪录,https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985$LR•IPV4•63『线路52』
+纪录,https://cdnbarinas.tvzamora.com/homehealth/index.m3u8$LR•IPV4•63『线路53』
+纪录,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8$LR•IPV4•63『线路54』
+纪录,https://cdnbarinas.tvzamora.com/dscience/index.m3u8$LR•IPV4•63『线路55』
+纪录,https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8$LR•IPV4•63『线路56』
+纪录,https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8$LR•IPV4•63『线路57』
+纪录,https://wer.hopslan.com/tlcX/index.m3u8$LR•IPV4•63『线路58』
+纪录,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8$LR•IPV4•63『线路59』
+纪录,https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8$LR•IPV4•63『线路60』
+纪录,https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8$LR•IPV4•63『线路61』
+纪录,http://tvsen7.aynascope.net/hgtv/index.m3u8$LR•IPV4•63『线路62』
+纪录,https://freem3u.xyz/api/live/play.m3u8?vid=99$LR•IPV4•63『线路63』
 
 儿童专享,#genre#
 3ABN Kids,https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8$LR•IPV4
@@ -1205,7 +1207,7 @@ Star World,http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8$LR•IPV4
 HITS,http://23.237.104.106:8080/USA_MOREMAX/index.m3u8$LR•IPV4•20『线路1』
 HITS,http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8$LR•IPV4•20『线路2』
 HITS,http://88.212.7.14/live/fb_premium_hungary/index.m3u8$LR•IPV4•20『线路3』
-HITS,http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8$LR•IPV4•20『线路4』
+HITS,http://31.148.48.15/Bridge_TV_Dance/index.m3u8$LR•IPV4•20『线路4』
 HITS,http://146.59.253.52:8080/hindihitshd/index.m3u8$LR•IPV4•20『线路5』
 HITS,http://38.188.186.47:4000/play/a04n/index.m3u8$LR•IPV4•20『线路6』
 HITS,http://91.235.165.117:8001/play/a06g/index.m3u8$LR•IPV4•20『线路7』
@@ -1260,8 +1262,7 @@ BBC Earth,http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8$LR•IPV4�
 BBC Earth,http://88.212.7.14/live/bbce_hun/index.m3u8$LR•IPV4•4『线路2』
 BBC Earth,https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/ert/usergenrx8ofzq1kr.m3u8$LR•IPV4•4『线路3』
 BBC Earth,https://nord.ayakkabiparti.lol/bbc/index.m3u8$LR•IPV4•4『线路4』
-CGTN纪录,https://0472.org/hls/cgtnd.m3u8$LR•IPV4•2『线路1』
-CGTN纪录,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8$LR•IPV4•2『线路2』
+CGTN纪录,https://0472.org/hls/cgtnd.m3u8$LR•IPV4
 BBC Food,https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8$LR•IPV4
 Tastemade en Espanol,https://tastemadees16us-xumo.amagi.tv/playlist.m3u8$LR•IPV4
 Tastemade Travel,https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8$LR•IPV4
@@ -1271,29 +1272,30 @@ CNA Originals,https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.
 Love The Planet DE,https://amg01821-amg01821c12-rlaxx-gb-10461.playouts.now.amagi.tv/playlist.m3u8$LR•IPV4
 Love The Planet ES,https://amg01821-lovetv-amg01821c9-rlaxx-gb-10458.playouts.now.amagi.tv/playlist.m3u8$LR•IPV4
 Love The Planet IT,https://amg01821-amg01821c11-rlaxx-gb-10459.playouts.now.amagi.tv/playlist.m3u8$LR•IPV4
-National Geographic HD,http://213.91.179.28:8000/play/a0ct$LR•IPV4•23『线路1』
-National Geographic HD,http://176.61.157.250/NationalGeographic/index.m3u8$LR•IPV4•23『线路2』
-National Geographic HD,http://88.212.15.50/live/test_ngc/playlist.m3u8$LR•IPV4•23『线路3』
-National Geographic HD,http://88.212.7.14/live/ngc_hun/index.m3u8$LR•IPV4•23『线路4』
-National Geographic HD,http://138.121.15.230:9002/NAT-GEO/index.m3u8$LR•IPV4•23『线路5』
-National Geographic HD,http://46.32.176.50/NationalGeographicHD/index.m3u8$LR•IPV4•23『线路6』
-National Geographic HD,http://92.114.85.87:8006/play/a00a/index.m3u8$LR•IPV4•23『线路7』
-National Geographic HD,http://212.5.144.156:8080/natgeo/index.m3u8$LR•IPV4•23『线路8』
-National Geographic HD,http://15.204.246.24:8080/NatGeoHD/index.m3u8$LR•IPV4•23『线路9』
-National Geographic HD,http://213.91.179.28:8000/play/a0cu$LR•IPV4•23『线路10』
-National Geographic HD,http://88.212.15.50/live/test_ngw/playlist.m3u8$LR•IPV4•23『线路11』
-National Geographic HD,http://88.212.7.14/live/ngw_hun/index.m3u8$LR•IPV4•23『线路12』
-National Geographic HD,http://92.114.85.87:8010/play/a005/index.m3u8$LR•IPV4•23『线路13』
-National Geographic HD,http://178.76.68.60:7442/50/mpegts$LR•IPV4•23『线路14』
-National Geographic HD,https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150$LR•IPV4•23『线路15』
-National Geographic HD,https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true$LR•IPV4•23『线路16』
-National Geographic HD,https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8$LR•IPV4•23『线路17』
-National Geographic HD,http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8$LR•IPV4•23『线路18』
-National Geographic HD,https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8$LR•IPV4•23『线路19』
-National Geographic HD,https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8$LR•IPV4•23『线路20』
-National Geographic HD,https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv$LR•IPV4•23『线路21』
-National Geographic HD,https://saran-live.ercdn.net/natgeowild/index.m3u8$LR•IPV4•23『线路22』
-National Geographic HD,http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8$LR•IPV4•23『线路23』
+National Geographic HD,http://213.91.179.28:8000/play/a0ct$LR•IPV4•24『线路1』
+National Geographic HD,http://176.61.157.250/NationalGeographic/index.m3u8$LR•IPV4•24『线路2』
+National Geographic HD,http://88.212.15.50/live/test_ngc/playlist.m3u8$LR•IPV4•24『线路3』
+National Geographic HD,http://88.212.7.14/live/ngc_hun/index.m3u8$LR•IPV4•24『线路4』
+National Geographic HD,http://138.121.15.230:9002/NAT-GEO/index.m3u8$LR•IPV4•24『线路5』
+National Geographic HD,http://46.32.176.50/NationalGeographicHD/index.m3u8$LR•IPV4•24『线路6』
+National Geographic HD,http://92.114.85.87:8006/play/a00a/index.m3u8$LR•IPV4•24『线路7』
+National Geographic HD,http://92.83.151.161:8808/play/a042/index.m3u8$LR•IPV4•24『线路8』
+National Geographic HD,http://212.5.144.156:8080/natgeo/index.m3u8$LR•IPV4•24『线路9』
+National Geographic HD,http://15.204.246.24:8080/NatGeoHD/index.m3u8$LR•IPV4•24『线路10』
+National Geographic HD,http://213.91.179.28:8000/play/a0cu$LR•IPV4•24『线路11』
+National Geographic HD,http://88.212.15.50/live/test_ngw/playlist.m3u8$LR•IPV4•24『线路12』
+National Geographic HD,http://88.212.7.14/live/ngw_hun/index.m3u8$LR•IPV4•24『线路13』
+National Geographic HD,http://92.114.85.87:8010/play/a005/index.m3u8$LR•IPV4•24『线路14』
+National Geographic HD,http://178.76.68.60:7442/50/mpegts$LR•IPV4•24『线路15』
+National Geographic HD,https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150$LR•IPV4•24『线路16』
+National Geographic HD,https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true$LR•IPV4•24『线路17』
+National Geographic HD,https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8$LR•IPV4•24『线路18』
+National Geographic HD,http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8$LR•IPV4•24『线路19』
+National Geographic HD,https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8$LR•IPV4•24『线路20』
+National Geographic HD,https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8$LR•IPV4•24『线路21』
+National Geographic HD,https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv$LR•IPV4•24『线路22』
+National Geographic HD,https://saran-live.ercdn.net/natgeowild/index.m3u8$LR•IPV4•24『线路23』
+National Geographic HD,http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8$LR•IPV4•24『线路24』
 
 春晚,#genre#
 春晚2025,https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8$LR•IPV4
@@ -1323,68 +1325,73 @@ HitFM,https://iptv.yang-1989.xyz/radio/w8p3vt.m3u8$LR•IPV4
 
 央视,#genre#
 CCTV风云剧场,https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4
-CCTV风云音乐,https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4
-CCTV兵器科技,https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4
+CCTV风云音乐,https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4•2『线路1』
+CCTV风云音乐,https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4•2『线路2』
+CCTV兵器科技,https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4•2『线路1』
+CCTV兵器科技,https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$LR•IPV4•2『线路2』
 
 卫视,#genre#
 辽宁公共,http://120.76.248.139/live/bfgd/4200000077.m3u8$LR•IPV4
 中华特产,http://120.76.248.139/live/bfgd/4200000158.m3u8$LR•IPV4
-兵团卫视,http://221.7.175.154:8445/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•3『线路1』
-兵团卫视,http://120.238.84.45:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•3『线路2』
-兵团卫视,http://61.138.99.166:10080/hls/89/index.m3u8$LR•IPV4•3『线路3』
-三沙卫视,https://srs.ssws.tv/video/sstv-10/index.m3u8$LR•IPV4
+兵团卫视,http://222.71.55.147:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•6『线路1』
+兵团卫视,http://221.7.175.154:8445/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•6『线路2』
+兵团卫视,http://198.204.228.26/live/btws.m3u8$LR•IPV4•6『线路3』
+兵团卫视,http://112.123.243.37:50085/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•6『线路4』
+兵团卫视,http://61.138.99.166:10080/hls/89/index.m3u8$LR•IPV4•6『线路5』
+兵团卫视,http://120.238.84.45:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•6『线路6』
+三沙卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws$LR•IPV4•2『线路1』
+三沙卫视,https://srs.ssws.tv/video/sstv-10/index.m3u8$LR•IPV4•2『线路2』
 梨园,https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549$LR•IPV4
 
 浙江,#genre#
 浙江新闻,https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8$LR•IPV4•2『线路1』
-浙江新闻,http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8$LR•IPV4•2『线路2』
+浙江新闻,https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?$LR•IPV4•2『线路2』
 浙江国际,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8$LR•IPV4•2『线路1』
-浙江国际,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?$LR•IPV4•2『线路2』
+浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8$LR•IPV4•2『线路2』
 浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8$LR•IPV4•2『线路1』
 浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?$LR•IPV4•2『线路2』
 浙江教科,https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8$LR•IPV4•2『线路1』
 浙江教科,http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8$LR•IPV4•2『线路2』
 浙江民生,https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8$LR•IPV4•3『线路1』
 浙江民生,http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8$LR•IPV4•3『线路2』
-浙江民生,http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8$LR•IPV4•3『线路3』
+浙江民生,https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?$LR•IPV4•3『线路3』
 上虞新闻综合,http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed$LR•IPV4
 上虞新商都,http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed$LR•IPV4•2『线路1』
 上虞新商都,http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8$LR•IPV4•2『线路2』
-武义新闻综合,http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed$LR•IPV4•2『线路1』
-武义新闻综合,http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8$LR•IPV4•2『线路2』
-余杭综合,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8$LR•IPV4•2『线路1』
-余杭综合,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed$LR•IPV4•2『线路2』
-余杭未来E,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed$LR•IPV4•2『线路1』
-余杭未来E,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8$LR•IPV4•2『线路2』
+武义新闻综合,http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8$LR•IPV4•2『线路1』
+武义新闻综合,http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed$LR•IPV4•2『线路2』
+余杭综合,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed$LR•IPV4
+余杭未来E,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8$LR•IPV4•2『线路1』
+余杭未来E,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed$LR•IPV4•2『线路2』
 中国蓝新闻,http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8$LR•IPV4
 龙泉新闻综合,http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8$LR•IPV4
-萧山生活,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8$LR•IPV4•2『线路1』
-萧山生活,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed$LR•IPV4•2『线路2』
-萧山新闻综合,https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8$LR•IPV4•2『线路1』
-萧山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8$LR•IPV4•2『线路2』
-浙江公共新闻,http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8$LR•IPV4•2『线路1』
-浙江公共新闻,http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8$LR•IPV4•2『线路2』
+萧山生活,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed$LR•IPV4
+萧山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed$LR•IPV4•3『线路1』
+萧山新闻综合,https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8$LR•IPV4•3『线路2』
+萧山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8$LR•IPV4•3『线路3』
+浙江公共新闻,http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8$LR•IPV4•2『线路1』
+浙江公共新闻,https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8$LR•IPV4•2『线路2』
 浙江教育,http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8$LR•IPV4
 嘉兴新闻综合,http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8$LR•IPV4
 浙江数码时代,http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8$LR•IPV4
 浙江遂昌,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8$LR•IPV4
 龙游新闻综合,https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8$LR•IPV4
 遂昌综合,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed$LR•IPV4
-缙云综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed$LR•IPV4•2『线路1』
-缙云综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?$LR•IPV4•2『线路2』
+缙云综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed$LR•IPV4
 缙云新闻综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8$LR•IPV4
 海宁新闻综合,https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8$LR•IPV4
 洞头综合,http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8$LR•IPV4
 松阳综合,http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8$LR•IPV4
 新昌生活,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8$LR•IPV4
-文成综合,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed$LR•IPV4•2『线路1』
-文成综合,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?$LR•IPV4•2『线路2』
-开化国家公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed$LR•IPV4
+文成综合,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?$LR•IPV4•2『线路1』
+文成综合,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed$LR•IPV4•2『线路2』
+开化国家公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed$LR•IPV4•2『线路1』
+开化国家公园,http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8$LR•IPV4•2『线路2』
 庆元综合,http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8$LR•IPV4
 嵊泗综合,http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8$LR•IPV4
 新昌新闻综合,https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8$LR•IPV4
 龙游生活娱乐,https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8$LR•IPV4
-余姚综合,https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8$LR•IPV4
+余姚综合,http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?$LR•IPV4
 永嘉新闻综合,http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8$LR•IPV4
 湖州公共,http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e$LR•IPV4
 湖州新闻综合,http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865$LR•IPV4
@@ -1394,10 +1401,10 @@ CCTV兵器科技,https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966b
 绍兴电视台公共,http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]$LR•IPV4
 浙江经济,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8$LR•IPV4•12『线路1』
 浙江经济,http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8$LR•IPV4•12『线路2』
-浙江经济,http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8$LR•IPV4•12『线路3』
-浙江经济,http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8$LR•IPV4•12『线路4』
+浙江经济,https://iptv.yang-1989.xyz/radio/ehxnhs.m3u8$LR•IPV4•12『线路3』
+浙江经济,http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8$LR•IPV4•12『线路4』
 浙江经济,http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8$LR•IPV4•12『线路5』
-浙江经济,https://iptv.yang-1989.xyz/radio/ehxnhs.m3u8$LR•IPV4•12『线路6』
+浙江经济,http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8$LR•IPV4•12『线路6』
 浙江经济,https://iptv.yang-1989.xyz/radio/vmcwft.m3u8$LR•IPV4•12『线路7』
 浙江经济,https://iptv.yang-1989.xyz/radio/e4m2sy.m3u8$LR•IPV4•12『线路8』
 浙江经济,https://iptv.yang-1989.xyz/radio/4xnmev.m3u8$LR•IPV4•12『线路9』
@@ -1406,10 +1413,9 @@ CCTV兵器科技,https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966b
 浙江经济,https://iptv.yang-1989.xyz/radio/9ta2c3.m3u8$LR•IPV4•12『线路12』
 衢州新闻综合,https://iptv.yang-1989.xyz/radio/b8sxgb.m3u8$LR•IPV4
 舟山新闻综合,https://iptv.yang-1989.xyz/radio/3wufwy.m3u8$LR•IPV4
-浙江钱江,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8$LR•IPV4•4『线路1』
-浙江钱江,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?$LR•IPV4•4『线路2』
-浙江钱江,http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8$LR•IPV4•4『线路3』
-浙江钱江,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8$LR•IPV4•4『线路4』
+浙江钱江,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8$LR•IPV4•3『线路1』
+浙江钱江,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?$LR•IPV4•3『线路2』
+浙江钱江,http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8$LR•IPV4•3『线路3』
 
 广东,#genre#
 广州竞赛,http://8.138.7.223/tv/gzjs.m3u8$LR•IPV4
@@ -1419,15 +1425,18 @@ CCTV兵器科技,https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966b
 汕头新闻综合,https://iptv.yang-1989.xyz/radio/xz4mwf.m3u8$LR•IPV4
 汕头经济生活,https://iptv.yang-1989.xyz/radio/n78g72.m3u8$LR•IPV4
 广东新闻,https://iptv.yang-1989.xyz/radio/uuvr4r.m3u8$LR•IPV4
-深圳卫视,http://119.39.9.8:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•3『线路1』
-深圳卫视,https://sztv-hls.sztv.com.cn/AxeFRth/500/c67hxsF.m3u8?sign=3a86a5773bbd8362d3f4673135cbf10a&t=6b188d76$LR•IPV4•3『线路2』
-深圳卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226959/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EGrVNEZREjuNVKiTJo2mtwg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$LR•IPV6•3『线路3』
+深圳卫视,http://204.12.221.218:8181/3m1080p/szws.m3u8$LR•IPV4•7『线路1』
+深圳卫视,http://74.91.26.218:82/live/szwshd.m3u8$LR•IPV4•7『线路2』
+深圳卫视,http://173.208.212.130:8181/720p/szwshd.m3u8$LR•IPV4•7『线路3』
+深圳卫视,http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub$LR•IPV4•7『线路4』
+深圳卫视,http://36.136.38.87:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•7『线路5』
+深圳卫视,http://119.39.9.8:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•7『线路6』
+深圳卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226959/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EGrVNEZREjuNVKiTJo2mtwg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$LR•IPV6•7『线路7』
 佛山顺德,https://iptv.yang-1989.xyz/radio/j8n6jf.m3u8$LR•IPV4
 
 上海,#genre#
 五星体育,https://iptv.yang-1989.xyz/radio/w5mabx.m3u8$LR•IPV4
-第一财经,http://8.138.7.223/tv/shtv.php?id=dycj$LR•IPV4•2『线路1』
-第一财经,https://iptv.yang-1989.xyz/radio/sxm3ua.m3u8$LR•IPV4•2『线路2』
+第一财经,https://iptv.yang-1989.xyz/radio/sxm3ua.m3u8$LR•IPV4
 上海新闻,https://iptv.yang-1989.xyz/radio/6rj49v.m3u8$LR•IPV4
 
 北京,#genre#
@@ -1444,30 +1453,32 @@ CCTV兵器科技,https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966b
 辽宁教育青少,http://120.76.248.139/live/bfgd/4200000075.m3u8$LR•IPV4
 辽宁生活,http://120.76.248.139/live/bfgd/4200000073.m3u8$LR•IPV4•2『线路1』
 辽宁生活,https://iptv.yang-1989.xyz/radio/vfhgmz.m3u8$LR•IPV4•2『线路2』
-辽宁经济,http://120.76.248.139/live/bfgd/4200000076.m3u8$LR•IPV4
+辽宁经济,http://dassby.qqff.top:99/live/辽宁经济/index.m3u8$LR•IPV4
 朝阳新闻综合,http://120.76.248.139/live/bfgd/4200000282.m3u8$LR•IPV4•2『线路1』
 朝阳新闻综合,https://iptv.yang-1989.xyz/radio/rk6953.m3u8$LR•IPV4•2『线路2』
 辽宁体育,http://dassby.qqff.top:99/live/辽宁体育/index.m3u8$LR•IPV4
 
 湖南,#genre#
-湖南都市,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2NzkyNDEzJnV1aWQ9MzFhMzM3YzgwNDQyNGY3YjgyYTQ5NWVkZDU5MTAxN2Emcz0zZTI4ZDI3MDhiZmI1ZGI4YTRkYzgwMWJjZjI3Nzk0YyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8$LR•IPV4•2『线路1』
-湖南都市,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2NzQ1NjEyJnV1aWQ9MTI1NzFhNTY0MjBkNGRiYmI1OWMyMWJkOGRiNTk0Mzcmcz1mODNmYThjNDYzYzRjMzljMjVkNGRjNjdlODJjMTliMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8$LR•IPV4•2『线路2』
-湖南经视,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2NzkyNDMwJnV1aWQ9NDc3M2U1NTRjYTdjNDUxOTgwMmNlNWE3ODkxYmI0Nzgmcz01NDJiYjhlNDY1ZDAyNjUyZGJhMjNhMzY3MWI1ZmMyYyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8$LR•IPV4•2『线路1』
-湖南经视,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2NzQ1NjI5JnV1aWQ9N2Y4YTVjYjQ4YzAxNDFkY2I5Yjg4MmM3MzNiM2NiNGUmcz00ZWM2YjYyOTk2OWFiMDc4NWIxNTM4YTRjYmZhMzI0ZCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8$LR•IPV4•2『线路2』
-湖南爱晚,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2NzkyNDA0JnV1aWQ9NTNkMmY3N2JkZjYwNGUxMjljZTRjZjkxMDdjN2Y0ZGMmcz02MjE1ZGFjYTUzZDgxMjE1M2ZhMTU2OWU4N2U0YWIxMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8$LR•IPV4•2『线路1』
-湖南爱晚,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2NzQ1NjA0JnV1aWQ9YWM1OWJiNjUzZGY2NGNmYjkxMTljOWFjYmU5NmI2NjQmcz0xMTI0NmU0OTgyNWJiMmM4ZmRmNTRiMzMxMTliZTgzMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8$LR•IPV4•2『线路2』
-湖南娱乐,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2NzkyNDIxJnV1aWQ9ZWNhMDU3MTRkYTcxNDgyNGEzNGMyODI1ZThkOTQxZmQmcz0wZmU3YTg4NmZhYzM5MTJkMTViMDBhZmM1NjViNjU0YSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8$LR•IPV4•2『线路1』
-湖南娱乐,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2NzQ1NjIxJnV1aWQ9ZWVhODhmNWQ1ZjFkNDdkODQwYjZhYTk2ZjBkMDM1MmEtNmEwZTI2Mzcmcz01MzJhNDUzNDlkZWVhMDE2ZDgyMTYxOWFjOTQ2YmYwNSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8$LR•IPV4•2『线路2』
-湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2NzkyNDU0JnV1aWQ9YTc0MTQ2NmUyMDFhNDFlNWIxYzVkMjM4YzAwOWVlNDcmcz01OTcxMDA4ZDFlYzM0NzVhYWFlMWJmNjNkYWI1NDdmMyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8$LR•IPV4•2『线路1』
-湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2NzQ1NjUzJnV1aWQ9MmY1NGU3ZjQ0YzNiNGJkNjkyOWM5MzJjYzA5NWFmMDMmcz0xNGQ1MTNiNmJmMTdjYjViMTczZDhiY2M2NmI0NzlmZiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8$LR•IPV4•2『线路2』
-长沙新闻,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2NzkyNDcwJnV1aWQ9NTc5M2UzNjlmNDdkNDQ5OWJiYmE2MTdiYTQ0MWY4ZTgmcz01YWNjN2ExYjhlOThhMTAyZjljNjhjMWU1NDBlZmJlNCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8$LR•IPV4•3『线路1』
-长沙新闻,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Njc0NTY2OSZ1dWlkPTQ4NzQ3OGMyOGM1YjQwYTk4NDQyZjYyOGEyNjg0NzBlJnM9ZGM3NDU0OWQ4ZmJlNzkwYmQyZmY5OWUyMGRhZjllMzQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/CSXWMPP360.m3u8$LR•IPV4•3『线路2』
-长沙新闻,https://iptv.yang-1989.xyz/radio/f7qzqd.m3u8$LR•IPV4•3『线路3』
-湖南卫视高清,http://120.196.232.43:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226698/1.m3u8$LR•IPV4•5『线路1』
-湖南卫视高清,http://101.66.194.75:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•5『线路2』
-湖南卫视高清,http://221.7.175.154:8445/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•5『线路3』
-湖南卫视高清,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8$LR•IPV4•5『线路4』
-湖南卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226509/1.m3u8?zoneoffset=480&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%7E%7EV2.0%7EIGb_ib7rnBX9_sANRKq9sg%7EpK8OKM5JoJWWbLRyLfPcUMkwWZ90MzSI9S9PDltJsYzd0ZGcS3Tkh7syciNKJa-w60mDOdwtDyoNwCx9aRgzHNH9AUREV_qvNJtXHRPzYw0%7EExtInfo9bj61dxzlMXrsixrqcFYPg%3D%3D%3A20221022013542%2C915973%2C119.123.71.209%2C20221022013542%2C10000100000000050000000003873458%2C915973%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C10000100000000060000000007253514_0%2CEND&GuardEncType=2$LR•IPV6•5『线路5』
+湖南都市,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NjgyNDgxMyZ1dWlkPTdmYjVjZTUwOTA5MjQ1OTM4NWRmZWRkMDNlNGNiM2I0JnM9ZmIxMjU2MmI2NDFkY2RlZGM4ODZhMGI3YWYwNzk5M2QmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8$LR•IPV4•2『线路1』
+湖南都市,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Njc5NjAxMyZ1dWlkPTAxZDZmMTQ5NDI4MjQ0Y2M5MzA4NTc5MzlkMDg1NjBjJnM9NTE1NzcxYjgzMTljOTFlMGY3NTE5Y2JlZTc5NDEyYTEmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8$LR•IPV4•2『线路2』
+湖南经视,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NjgyNDgzMCZ1dWlkPTBmMDQ3YTY3MTJmNDQxNDM5NDVjNmJkOTdjYzIyNWFlJnM9ZmE3MmYzNmEyNWE5YzNmOTRmNGRkNDFiYzkwOWYxOGQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNJSMPP360.m3u8$LR•IPV4•2『线路1』
+湖南经视,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2Nzk2MDI5JnV1aWQ9NDA0NGMzZjgxNmZkNDRjODg0ODE3Y2UwYjg2YzhlYWUmcz1lZjExNzFhM2JlYTY3MjEyZDc5ZTI4NzNkODVmYWU4NyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8$LR•IPV4•2『线路2』
+湖南爱晚,http://phonehw.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWh3X3Bob25lJmVzPTE3OTY4MjQ4MDQmdXVpZD1lNzM0NGMyY2E2NDM0OWJiODYxZGVkYzQwMmUzNGFlYSZzPTY0YzU5NTU5N2YxOTg3ZmQ4NDM0MWJlMmUyMWJlZjdjJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNGGMPP360.m3u8$LR•IPV4•2『线路1』
+湖南爱晚,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2Nzk2MDA0JnV1aWQ9OGMxNjNiZGM4ZGYzNGYzMGFhY2IzOWY2ODE2OGVhNmImcz0xYThlMzFlYTUxOWE5NjZmMDZiYmIzZWQ2NDUxYzNjNSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8$LR•IPV4•2『线路2』
+湖南娱乐,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2ODI0ODIyJnV1aWQ9N2E1MTQ3ZGU3MTExNDFkNmIzMWViZWMyOTgzZDM5OTUmcz0zMGE5MmU2ZTkwYzk3N2Q1MDU0YTExZjBhNmM3ZGM5MCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8$LR•IPV4•2『线路1』
+湖南娱乐,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5Njc5NjAyMSZ1dWlkPTEzZWU1MTExNzE5ZjQ5YmQ5NWE0ZGUwYmYzNWNjMzU4JnM9MDcwNzQzYTRmMmYzNWNlMGRkNDc3M2ZlZjkwM2U3NjYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNYLMPP360.m3u8$LR•IPV4•2『线路2』
+湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2ODI0ODU0JnV1aWQ9ZDdjYzgxN2VhNmU1NGUzYTljN2Y0YzQ1YTBkMTkwMmMmcz1iNjIyYzg3NTYxMzc5ZjNhNDRmZDdhMzIyMzYyNTY4MSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8$LR•IPV4•2『线路1』
+湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2Nzk2MDUzJnV1aWQ9YjUyZjkzNDQ0MTVjNDk4N2I5MTM2YTQ0MGIzNmFjZWMmcz1mMWYyNzQzOWQ0NzRkN2FiMGMyMDU1OTg2ZGEyYzkzZCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8$LR•IPV4•2『线路2』
+长沙新闻,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NjgyNDg3MSZ1dWlkPTEyOTExYjYzN2UxNjRhODk4ZmJlZWY0N2NhNGRhZDFjJnM9ZjkxYTg1YzI1ZDBhZTQ5NTFkZTU0YjBmMmYzM2M4NDcmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/CSXWMPP360.m3u8$LR•IPV4•3『线路1』
+长沙新闻,https://iptv.yang-1989.xyz/radio/f7qzqd.m3u8$LR•IPV4•3『线路2』
+长沙新闻,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk2Nzk2MDY5JnV1aWQ9OGMwZDQzYmUyYTEzNDA5NWIzMWQzMGZjMmFiZTliYTMmcz1lOTY5N2Q2MzI5MTNhZDI1ZmM3ZTk1NWNhYWE5MWFkYiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8$LR•IPV4•3『线路3』
+湖南卫视高清,http://120.198.95.220:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&down=1$LR•IPV4•7『线路1』
+湖南卫视高清,http://222.223.41.27:8888/hls/27/index.m3u8$LR•IPV4•7『线路2』
+湖南卫视高清,http://222.90.21.30:9901/hls/18/index.m3u8$LR•IPV4•7『线路3』
+湖南卫视高清,http://58.56.162.102:4466/newlive/live/hls/18/live.m3u8$LR•IPV4•7『线路4』
+湖南卫视高清,http://120.196.232.43:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226698/1.m3u8$LR•IPV4•7『线路5』
+湖南卫视高清,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8$LR•IPV4•7『线路6』
+湖南卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226509/1.m3u8?zoneoffset=480&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%7E%7EV2.0%7EIGb_ib7rnBX9_sANRKq9sg%7EpK8OKM5JoJWWbLRyLfPcUMkwWZ90MzSI9S9PDltJsYzd0ZGcS3Tkh7syciNKJa-w60mDOdwtDyoNwCx9aRgzHNH9AUREV_qvNJtXHRPzYw0%7EExtInfo9bj61dxzlMXrsixrqcFYPg%3D%3D%3A20221022013542%2C915973%2C119.123.71.209%2C20221022013542%2C10000100000000050000000003873458%2C915973%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C10000100000000060000000007253514_0%2CEND&GuardEncType=2$LR•IPV6•7『线路7』
 
 湖北,#genre#
 江夏新闻综合,http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd$LR•IPV4
@@ -1517,10 +1528,8 @@ Sky Sports,https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8$LR•IPV4•7�
 Sky Sports,https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts$LR•IPV4•7『线路5』
 Sky Sports,https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8$LR•IPV4•7『线路6』
 Sky Sports,https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8$LR•IPV4•7『线路7』
-CCTV-5+体育,http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•4『线路1』
-CCTV-5+体育,http://110.72.84.44:808/hls/14/index.m3u8$LR•IPV4•4『线路2』
-CCTV-5+体育,http://219.147.245.238:25480/newlive/live/hls/6/live.m3u8$LR•IPV4•4『线路3』
-CCTV-5+体育,http://110.72.84.47:808/hls/14/index.m3u8$LR•IPV4•4『线路4』
+CCTV-5+体育,http://218.13.139.26:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•2『线路1』
+CCTV-5+体育,http://124.228.160.3:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•2『线路2』
 AKC TV Meet The Breeds,https://install.akctvcontrol.com/speed/broadcast/139/desktop-playlist.m3u8$LR•IPV4
 Ohotnik i rybolov HD,https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8$LR•IPV4
 Outdoor Channel HD,http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8$LR•IPV4•2『线路1』
@@ -2279,13 +2288,14 @@ RTHK TV 31 (港台電視31),https://rthktv31-live.akamaized.net/hls/live/2036818
 RTHK TV 32 (港台電視32),https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8$LR•IPV4
 RTHK TV 33 (港台電視33),https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8$LR•IPV4
 RTHK TV 34 (港台電視34),https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8$LR•IPV4
-Food Network,http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8$LR•IPV4•7『线路1』
-Food Network,http://88.212.7.14/live/fn_hungary/index.m3u8$LR•IPV4•7『线路2』
-Food Network,http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8$LR•IPV4•7『线路3』
-Food Network,http://168.196.127.137:6001/play/a09v/index.m3u8$LR•IPV4•7『线路4』
-Food Network,https://freem3u.xyz/api/live/play.m3u8?vid=215$LR•IPV4•7『线路5』
-Food Network,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8$LR•IPV4•7『线路6』
-Food Network,https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8$LR•IPV4•7『线路7』
+Food Network,http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8$LR•IPV4•8『线路1』
+Food Network,http://88.212.7.14/live/fn_hungary/index.m3u8$LR•IPV4•8『线路2』
+Food Network,http://92.83.151.161:8808/play/a050/index.m3u8$LR•IPV4•8『线路3』
+Food Network,http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8$LR•IPV4•8『线路4』
+Food Network,http://168.196.127.137:6001/play/a09v/index.m3u8$LR•IPV4•8『线路5』
+Food Network,https://freem3u.xyz/api/live/play.m3u8?vid=215$LR•IPV4•8『线路6』
+Food Network,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8$LR•IPV4•8『线路7』
+Food Network,https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8$LR•IPV4•8『线路8』
 RTL9,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8$LR•IPV4
 Antena 3 Internacional,http://138.59.177.78:9999/play/a08q/index.m3u8$LR•IPV4
 Showtime,http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8$LR•IPV4
@@ -2390,24 +2400,21 @@ Canal 13 Oaxaca,https://stream-207963.castr.net/65313d270e749722b6474684/live_0b
 Canal 13 Puebla,https://stream-207963.castr.net/65313d270e749722b6474684/live_19c1e870dfbf11eeadd41749c3286f4a/index.fmp4.m3u8$LR•IPV4
 Canal 13 Tabasco,https://stream-207963.castr.net/65313d270e749722b6474684/live_185f5f10888711ee83e2f144889e3879/index.fmp4.m3u8$LR•IPV4
 Canal 13 Tapachula,https://stream-207963.castr.net/65313d270e749722b6474684/live_2b589fc0dfbf11ee9ce13534ca2a46c3/index.fmp4.m3u8$LR•IPV4
-CCTV-4 America,http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•18『线路1』
-CCTV-4 America,http://60.223.94.153:9003/hls/4/index.m3u8$LR•IPV4•18『线路2』
-CCTV-4 America,http://222.223.41.27:8888/hls/4/index.m3u8$LR•IPV4•18『线路3』
-CCTV-4 America,http://221.7.175.154:8445/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•18『线路4』
-CCTV-4 America,http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•18『线路5』
-CCTV-4 America,http://58.56.162.102:4466/newlive/live/hls/4/live.m3u8$LR•IPV4•18『线路6』
-CCTV-4 America,http://222.89.19.132:808/hls/4/index.m3u8$LR•IPV4•18『线路7』
-CCTV-4 America,http://120.40.39.246:352/newlive/live/hls/4/live.m3u8$LR•IPV4•18『线路8』
-CCTV-4 America,http://118.193.115.2:9901/tsfile/live/0004_1.m3u8?key=txiptv$LR•IPV4•18『线路9』
-CCTV-4 America,http://38.75.136.137:98/gslb/dsdqpub/cctv4hd.m3u8?auth=testpub$LR•IPV4•18『线路10』
-CCTV-4 America,http://219.147.245.238:25480/newlive/live/hls/4/live.m3u8$LR•IPV4•18『线路11』
-CCTV-4 America,http://173.208.234.146/live/cctv4.m3u8$LR•IPV4•18『线路12』
-CCTV-4 America,http://104.152.209.49:8181/720p/cctv4.m3u8$LR•IPV4•18『线路13』
-CCTV-4 America,http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•18『线路14』
-CCTV-4 America,http://110.72.84.64:808/hls/113/index.m3u8$LR•IPV4•18『线路15』
-CCTV-4 America,http://221.226.51.220:50081/newlive/live/hls/4/live.m3u8$LR•IPV4•18『线路16』
-CCTV-4 America,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8$LR•IPV4•18『线路17』
-CCTV-4 America,https://iptv.yang-1989.xyz/radio/s4nr4t.m3u8$LR•IPV4•18『线路18』
+CCTV-4 America,http://221.7.175.154:8445/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•15『线路1』
+CCTV-4 America,http://222.223.41.27:8888/hls/4/index.m3u8$LR•IPV4•15『线路2』
+CCTV-4 America,http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•15『线路3』
+CCTV-4 America,http://122.136.195.178:8085/hls/4/index.m3u8$LR•IPV4•15『线路4』
+CCTV-4 America,http://38.75.136.137:98/gslb/dsdqpub/cctv4hd.m3u8?auth=testpub$LR•IPV4•15『线路5』
+CCTV-4 America,http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•15『线路6』
+CCTV-4 America,http://74.91.26.218:82/live/cctv4hd.m3u8$LR•IPV4•15『线路7』
+CCTV-4 America,http://219.147.245.238:25480/newlive/live/hls/4/live.m3u8$LR•IPV4•15『线路8』
+CCTV-4 America,http://38.75.136.137:98/gslb/dsdqbv/cctv4hd.m3u8?auth=test20251009$LR•IPV4•15『线路9』
+CCTV-4 America,http://107.150.60.122/live/cctv4hd.m3u8$LR•IPV4•15『线路10』
+CCTV-4 America,http://221.226.51.220:50081/newlive/live/hls/4/live.m3u8$LR•IPV4•15『线路11』
+CCTV-4 America,http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•15『线路12』
+CCTV-4 America,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8$LR•IPV4•15『线路13』
+CCTV-4 America,http://sagrad.org:8181/3m1080p/cctv4hd.m3u8$LR•IPV4•15『线路14』
+CCTV-4 America,https://iptv.yang-1989.xyz/radio/s4nr4t.m3u8$LR•IPV4•15『线路15』
 Fox West,http://stream.cammonitorplus.net/1799/index.m3u8$LR•IPV4
 ITV,http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8$LR•IPV4•4『线路1』
 ITV,https://redirector.dps.live/hls/itv/playlist.m3u8$LR•IPV4•4『线路2』
